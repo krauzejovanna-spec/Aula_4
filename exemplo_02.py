@@ -32,6 +32,9 @@ match nota:
         print('Bom')
     case n if 8 <= n <= 10:
         print('excelente')
+    case _:
+        print('nota inválida!')
+        
         
 
 
